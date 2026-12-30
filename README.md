@@ -8,19 +8,19 @@ The application supports multimodal document understanding by combining text ext
 
 # Features
 
-- 📄 PDF document ingestion
-- 📝 Intelligent text extraction using PyMuPDF
-- 🖼️ Automatic image extraction
-- 📊 Table detection
-- 🔀 Smart document chunking
-- 🧠 Semantic search using ChromaDB
-- 🔍 Context-aware retrieval
-- 🤖 Gemini-powered response generation
-- 👁️ Vision-language image captioning (Florence-2)
-- 💬 Streaming responses
-- 📚 Conversation history
-- 📌 Source attribution for every answer
-- ⚡ Interactive Streamlit interface
+-  PDF document ingestion
+-  Intelligent text extraction using PyMuPDF
+-  Automatic image extraction
+-  Table detection
+-  Smart document chunking
+-  Semantic search using ChromaDB
+-  Context-aware retrieval
+-  Gemini-powered response generation
+-  Vision-language image captioning (Florence-2)
+-  Streaming responses
+-  Conversation history
+-  Source attribution for every answer
+-  Interactive Streamlit interface
 
 ---
 
